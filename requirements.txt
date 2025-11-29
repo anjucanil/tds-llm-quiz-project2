@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+playwright
+bs4
+pandas
+numpy
+requests
+python-multipart
